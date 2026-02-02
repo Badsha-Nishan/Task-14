@@ -54,16 +54,23 @@
 // sample-input: I am learning Programming to become a programmer
 // sample-output: Programming
 
-function longest(str) {
-  const divide = str.split(" ");
-  let long = "";
-  for (const val of divide) {
-    if (val.length > long.length) {
-      long = val;
-    }
-  }
-  return long;
-}
-const sentence = "I am learning Programming to become a programmer";
-const result = longest(sentence);
-console.log(result);
+// function longest(str) {
+//   const divide = str.split(" ");
+//   let long = "";
+//   for (const val of divide) {
+//     if (val.length > long.length) {
+//       long = val;
+//     }
+//   }
+//   return long;
+// }
+// const sentence = "I am learning Programming to become a programmer";
+// const result = longest(sentence);
+// console.log(result);
+
+// Task-5:
+// Generate a random number between 10 to 20.
+
+const random = Math.floor(Math.random() * 11 + 10);
+
+console.log(random);

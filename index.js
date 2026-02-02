@@ -28,23 +28,42 @@
 // Task-3:
 // Write a function to count the number of vowels in a string.
 
-function vowels(str) {
-  const low = str.toLowerCase();
-  let count = 0;
-  for (const char of low) {
-    if (
-      char === "a" ||
-      char === "e" ||
-      char === "i" ||
-      char === "o" ||
-      char === "u"
-    ) {
-      count++;
+// function vowels(str) {
+//   const low = str.toLowerCase();
+//   let count = 0;
+//   for (const char of low) {
+//     if (
+//       char === "a" ||
+//       char === "e" ||
+//       char === "i" ||
+//       char === "o" ||
+//       char === "u"
+//     ) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// const name = "Programming Hero is the best";
+// const total = vowels(name);
+// console.log(total);
+
+// Task-4:
+// Write a function to find the longest word in a given string.
+// sample-input: I am learning Programming to become a programmer
+// sample-output: Programming
+
+function longest(str) {
+  const divide = str.split(" ");
+  let long = "";
+  for (const val of divide) {
+    if (val.length > long.length) {
+      long = val;
     }
   }
-  return count;
+  return long;
 }
-
-const name = "Programming Hero is the best";
-const total = vowels(name);
-console.log(total);
+const sentence = "I am learning Programming to become a programmer";
+const result = longest(sentence);
+console.log(result);

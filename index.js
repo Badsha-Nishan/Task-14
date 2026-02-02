@@ -18,9 +18,33 @@
 // find: 25
 // output: 0
 
-function count(arr, find) {
-  return arr.filter((val) => val === find).length;
+// function count(arr, find) {
+//   return arr.filter((val) => val === find).length;
+// }
+// const numbers = [5, 6, 11, 12, 98, 5];
+// const result = count(numbers, 5);
+// console.log(result);
+
+// Task-3:
+// Write a function to count the number of vowels in a string.
+
+function vowels(str) {
+  const low = str.toLowerCase();
+  let count = 0;
+  for (const char of low) {
+    if (
+      char === "a" ||
+      char === "e" ||
+      char === "i" ||
+      char === "o" ||
+      char === "u"
+    ) {
+      count++;
+    }
+  }
+  return count;
 }
-const numbers = [5, 6, 11, 12, 98, 5];
-const result = count(numbers, 5);
-console.log(result);
+
+const name = "Programming Hero is the best";
+const total = vowels(name);
+console.log(total);
